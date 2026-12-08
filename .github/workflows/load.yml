@@ -23,8 +23,7 @@ jobs:
           elixir-version: "1.20"
           otp-version: "29"
 
-      # @main until v1.5.0 is tagged, then @v1.5.0 as mix stampede.gen.ci writes.
-      - uses: mandar1045/stampede@main
+      - uses: mandar1045/stampede@v1.5.0
         with:
           scenario: loadtest/home.exs
           start: mix phx.server

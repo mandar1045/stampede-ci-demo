@@ -70,8 +70,7 @@ defmodule Demo.MixProject do
       {:jason, "~> 1.2"},
       {:dns_cluster, "~> 0.2.0"},
       {:bandit, "~> 1.5"},
-      # Stampede from GitHub until 1.5.0 is on Hex: {:stampede, "~> 1.5", only: [:dev, :test]}
-      {:stampede, github: "mandar1045/stampede", only: [:dev, :test]}
+      {:stampede, "~> 1.5", only: [:dev, :test]}
     ]
   end
 
