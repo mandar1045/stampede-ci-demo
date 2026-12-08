@@ -15,3 +15,5 @@ $ mix stampede.gen.ci loadtest/home.exs
 The workflow is in [.github/workflows/load.yml](.github/workflows/load.yml),
 and the scenario in [loadtest/home.exs](loadtest/home.exs). See the pull
 requests for what the action comments.
+
+The app is the one `mix phx.new` writes, with nothing changed but Stampede.
